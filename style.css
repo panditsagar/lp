@@ -5,19 +5,20 @@
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: 'Montserrat', sans-serif;
 
-  /* Solid Colors based on screenshots */
-  --bg-dark: #000000;
-  --bg-light: #0b0b0b;
-  --bg-card: #141414;
+  /* Forest Emerald & Soft Mint Theme */
+  --bg-dark: #050806;             /* Deep Forest Green-Black */
+  --bg-light: #0b100d;            /* Slate-Forest background */
+  --bg-card: #121b15;             /* Matte Moss-Slate card background */
   
   --text-main: #ffffff;
-  --text-body: #d1d5db;
-  --text-muted: #71717a;
+  --text-body: #d1dcd6;           /* Soft sage-white body text */
+  --text-muted: #829489;          /* Muted moss grey */
   
-  --color-brand: #e5c158;         /* Solid Warm Gold-Yellow */
-  --color-brand-hover: #cca63b;   /* Slightly Darker Gold */
-  --color-border: #27272a;        /* Subtle Zinc Border */
-  --color-border-dark: #3f3f46;
+  --color-brand: #10b981;         /* Vibrant Mint Emerald */
+  --color-brand-hover: #059669;
+  --color-brand-text: #000000;    /* High-contrast black text on brand highlights */
+  --color-border: #1e2e24;        /* Subtle dark-forest border */
+  --color-border-dark: #2d4335;
   --color-success: #10b981;
 
   --transition-fast: 0.15s ease;
@@ -106,7 +107,7 @@ p {
 
 .btn-primary {
   background-color: var(--color-brand);
-  color: #000000;
+  color: var(--color-brand-text);
 }
 
 .btn-primary:hover {
@@ -121,7 +122,7 @@ p {
 
 .btn-secondary:hover {
   background-color: var(--color-brand);
-  color: #000000;
+  color: var(--color-brand-text);
 }
 
 /* Sections */
@@ -256,7 +257,7 @@ section {
   background: var(--color-brand);
   border: 1px solid var(--color-brand);
   border-radius: 50%;
-  color: #000000;
+  color: var(--color-brand-text);
   font-weight: 900;
   flex-shrink: 0;
 }
@@ -379,7 +380,7 @@ section {
   background: var(--color-brand);
   border: 1px solid var(--color-brand);
   border-radius: 50%;
-  color: #000000;
+  color: var(--color-brand-text);
   font-weight: 900;
   flex-shrink: 0;
 }
@@ -607,7 +608,7 @@ section {
   justify-content: center;
   width: 3.5rem;
   height: 3.5rem;
-  background-color: rgba(229, 193, 88, 0.1);
+  background-color: rgba(16, 185, 129, 0.1);
   border: 1px solid var(--color-brand);
   color: var(--color-brand);
   border-radius: 50%;
